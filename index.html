@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PawMatch · Find your match</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">PawMatch<span>adopt, don't shop</span></div>
+  <nav id="nav">
+    <button data-tab="discover" class="on">Discover</button>
+    <button data-tab="browse">Browse</button>
+    <button data-tab="journey">My journey</button>
+    <button data-tab="desk">Shelter desk</button>
+    <button data-tab="admin">Manage</button>
+    <button data-tab="reports">Reports</button>
+    <button data-tab="sql">SQL lab</button>
+  </nav>
+  <label class="who">Signed in as
+    <select id="who"></select>
+  </label>
+</header>
+<div id="toast" role="status"></div>
+<main id="view"></main>
+<dialog id="dlg"><div id="dlgBody"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
